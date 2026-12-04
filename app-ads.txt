@@ -1,0 +1,1 @@
+# Paste the line from AdMob here (Apps > app-ads.txt)
