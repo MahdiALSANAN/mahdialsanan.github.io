@@ -1,1 +1,1 @@
-# Paste the line from AdMob here (Apps > app-ads.txt)
+google.com, pub-8109140112523033, DIRECT, f08c47fec0942fa0
